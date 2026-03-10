@@ -36,10 +36,10 @@
 
 | Nombre | Rol | GitHub |
 |--------|-----|--------|
-| ALEJANDRO ARANA FERNANDEZ. 2220232039 | Líder de Proyecto / Scrum-Master| @usuario1 |
-| JUAN MIGUEL ROBAYO DIAZ 2220232004 | Product Owner | @usuario2 |
-| JHOAN ORTIZ PARRA | Backend Developer | @usuario3 |
-| SERGIO ANDRES | Base de Datos / QA | @usuario4 |
+| ALEJANDRO ARANA FERNANDEZ 2220232039 | Líder de Proyecto / Scrum-Master| @alejandroarana2005 |
+| JUAN MIGUEL ROBAYO DIAZ 2220232004 | Product Owner | @Juanmird-22|
+| JHOAN ORTIZ PARRA | Backend Developer | @jhoanortiz-rgb|
+| SERGIO ANDRES | Base de Datos / QA | @sergiomartinez77|
 
 ---
 
