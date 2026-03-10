@@ -4,10 +4,10 @@
 
 | Rol | Integrante | GitHub | Responsabilidades Principales |
 |-----|-----------|--------|-------------------------------|
-| **Líder de Proyecto / Fullstack** | _(Nombre 1)_ | @usuario1 | Coordinación del equipo, integración frontend-backend, revisión de PRs, documentación general, resolución de conflictos técnicos |
-| **Frontend Developer** | _(Nombre 2)_ | @usuario2 | Desarrollo de interfaces con React + Tailwind, responsividad, componentes reutilizables, experiencia de usuario |
-| **Backend Developer** | _(Nombre 3)_ | @usuario3 | API REST con Express, autenticación JWT, lógica de negocio, notificaciones con Nodemailer |
-| **BD + QA** | _(Nombre 4)_ | @usuario4 | Diseño del esquema MySQL, migraciones con Sequelize, seeders de datos de prueba, pruebas funcionales |
+| **Líder de Proyecto / Scrum-Master** | Alejandro Arana Fernandez | @alejandroarana2005 | Coordinación del equipo, integración frontend-backend, revisión de PRs, documentación general, resolución de conflictos técnicos |
+| **Frontend Developer** | Juan Miguel Robayo Diaz | @usuario2 | Desarrollo de interfaces con React + Tailwind, responsividad, componentes reutilizables, experiencia de usuario |
+| **Backend Developer** | Sergio Andrés Martínez Aroca | @usuario3 | API REST con Express, autenticación JWT, lógica de negocio, notificaciones con Nodemailer |
+| **BD + QA** | Jhoan Ortiz Parra | @usuario4 | Diseño del esquema MySQL, migraciones con Sequelize, seeders de datos de prueba, pruebas funcionales |
 
 ---
 
