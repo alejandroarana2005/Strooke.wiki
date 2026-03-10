@@ -1,15 +1,15 @@
-# 🧢 CapStore — Plataforma Web para Venta y Distribución de Gorras
+# 🧢 Strooke — Plataforma Web para Venta y Distribución de Gorras
 
-> **Proyecto Universitario · Ingeniería de Software**
+> **Universidad de Ibagué - Ingeniería de software II**
 > Repositorio oficial | Equipo de desarrollo | Avance académico
 
 ---
 
-## 📌 ¿Qué es CapStore?
+## 📌 ¿Qué es Strooke?
 
-**CapStore** es una plataforma de comercio electrónico desarrollada como proyecto universitario, orientada a la venta y distribución de gorras. El sistema simula un e-commerce completo con gestión de usuarios, catálogo dinámico, carrito de compras, trazabilidad de envíos y panel administrativo.
+**Strooke** es una plataforma de comercio electrónico, orientada a la venta y distribución de gorras. El sistema simula un e-commerce completo con gestión de usuarios, catálogo dinámico, carrito de compras, trazabilidad de envíos y panel administrativo.
 
-> **Problema que resuelve:** Las tiendas pequeñas de accesorios no cuentan con herramientas digitales propias para gestionar ventas, inventario y seguimiento de pedidos de manera centralizada. CapStore ofrece una solución web completa, accesible desde cualquier dispositivo.
+> **Problema que resuelve:** Las tiendas pequeñas de accesorios no cuentan con herramientas digitales propias para gestionar ventas, inventario y seguimiento de pedidos de manera centralizada. Strooke ofrece una solución web completa, accesible desde cualquier dispositivo.
 
 ---
 
@@ -36,10 +36,10 @@
 
 | Nombre | Rol | GitHub |
 |--------|-----|--------|
-| _(Nombre 1)_ | Líder de Proyecto / Fullstack | @usuario1 |
-| _(Nombre 2)_ | Frontend Developer | @usuario2 |
-| _(Nombre 3)_ | Backend Developer | @usuario3 |
-| _(Nombre 4)_ | Base de Datos / QA | @usuario4 |
+| ALEJANDRO ARANA FERNANDEZ. 2220232039 | Líder de Proyecto / Scrum-Master| @usuario1 |
+| JUAN MIGUEL ROBAYO DIAZ 2220232004 | Product Owner | @usuario2 |
+| JHOAN ORTIZ PARRA | Backend Developer | @usuario3 |
+| SERGIO ANDRES | Base de Datos / QA | @usuario4 |
 
 ---
 
