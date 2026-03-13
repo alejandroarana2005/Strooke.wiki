@@ -43,7 +43,7 @@
 
 ---
 
-## 🛠️ Stack Tecnológico (Resumen)
+## 🛠️ Tecnologías utilizadas
 
 ```
 Frontend   → React + Vite + Tailwind CSS
