@@ -43,19 +43,6 @@
 
 ---
 
-## 🏗️ Estado del Proyecto
-
-| Fase | Estado |
-|------|--------|
-| Análisis de Requerimientos | ✅ Completado |
-| Diseño del Sistema | 🔄 En progreso |
-| Desarrollo Sprint 1 | ⏳ Pendiente |
-| Desarrollo Sprint 2 | ⏳ Pendiente |
-| Pruebas | ⏳ Pendiente |
-| Despliegue | ⏳ Pendiente |
-
----
-
 ## 🛠️ Stack Tecnológico (Resumen)
 
 ```
