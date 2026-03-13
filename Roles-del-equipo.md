@@ -5,9 +5,9 @@
 | Rol | Integrante | GitHub | Responsabilidades Principales |
 |-----|-----------|--------|-------------------------------|
 | **Líder de Proyecto / Scrum-Master** | Alejandro Arana Fernandez | @alejandroarana2005 | Coordinación del equipo, integración frontend-backend, revisión de PRs, documentación general, resolución de conflictos técnicos |
-| **Frontend Developer** | Juan Miguel Robayo Diaz | @usuario2 | Desarrollo de interfaces con React + Tailwind, responsividad, componentes reutilizables, experiencia de usuario |
-| **Backend Developer** | Sergio Andrés Martínez Aroca | @usuario3 | API REST con Express, autenticación JWT, lógica de negocio, notificaciones con Nodemailer |
-| **BD + QA** | Jhoan Ortiz Parra | @usuario4 | Diseño del esquema MySQL, migraciones con Sequelize, seeders de datos de prueba, pruebas funcionales |
+| **Frontend Developer / Product Owner** | Juan Miguel Robayo Diaz | @Juanmird-22 | Desarrollo de interfaces con React + Tailwind, responsividad, componentes reutilizables, experiencia de usuario , documentación general , contacto con el cliente |
+| **Backend Developer** | Jhoan Ortiz Parra | @jhoanortiz-rgb | API REST con Express, autenticación JWT, lógica de negocio, notificaciones con Nodemailer |
+| **BD + QA** | Sergio Andrés Martínez Aroca | @sergiomartinez77 | Diseño del esquema MySQL, migraciones con Sequelize, seeders de datos de prueba, pruebas funcionales |
 
 ---
 
