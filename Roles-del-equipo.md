@@ -5,13 +5,38 @@
 | Rol | Integrante | GitHub | Responsabilidades Principales |
 |-----|-----------|--------|-------------------------------|
 | **Líder de Proyecto / Scrum-Master** | Alejandro Arana Fernandez | @alejandroarana2005 | Coordinación del equipo, integración frontend-backend, revisión de PRs, documentación general, resolución de conflictos técnicos |
-| **Frontend Developer / Product Owner** | Juan Miguel Robayo Diaz | @Juanmird-22 | Desarrollo de interfaces con React + Tailwind, responsividad, componentes reutilizables, experiencia de usuario , documentación general , contacto con el cliente |
+| **Frontend Developer / Product Owner** | Juan Miguel Robayo Diaz | @Juanmird-22 | Desarrollo de interfaces con React + Tailwind, responsividad, experiencia de usuario , documentación general , representar la visión del cliente, validar que el producto cumpla los objetivos de negocio |
 | **Backend Developer** | Jhoan Ortiz Parra | @jhoanortiz-rgb | API REST con Express, autenticación JWT, lógica de negocio, notificaciones con Nodemailer |
 | **BD + QA** | Sergio Andrés Martínez Aroca | @sergiomartinez77 | Diseño del esquema MySQL, migraciones con Sequelize, seeders de datos de prueba, pruebas funcionales |
 
 ---
 
 ## Responsabilidades Detalladas
+
+### 🎯 Product Owner 
+
+**Visión del producto:**
+
+-Representar los intereses del cliente y los usuarios finales en cada decisión del proyecto.
+-Definir y comunicar claramente la visión del producto al equipo.
+-Asegurarse de que el sistema resuelva el problema real del negocio.
+-Validar que las funcionalidades entregadas cumplan con los objetivos planteados.
+
+**Gestión del backlog:**
+
+-Crear, mantener y priorizar el backlog de historias de usuario.
+-Definir los criterios de aceptación de cada historia de usuario junto con el equipo.
+-Aprobar o rechazar las historias de usuario completadas al final de cada sprint.
+-Ajustar prioridades del backlog según el avance y los imprevistos del proyecto.
+
+**Comunicación y validación:**
+
+-Ser el punto de contacto principal con el cliente (docente / usuario simulado).
+-Gestionar y documentar las actas de reunión con el cliente.
+-Asegurarse de que los requerimientos estén claros antes de iniciar cada sprint.
+-Presentar el avance del producto al cliente al cierre de cada sprint (Sprint Review).
+
+---
 
 ### 🏆 Líder de Proyecto / Fullstack
 
