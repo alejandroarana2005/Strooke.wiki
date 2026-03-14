@@ -3,14 +3,14 @@ El diagrama oficial del User Flow fue elaborado por el equipo y se encuentra dis
 
 ## 📄 Ver diagrama
 
-> ### 👉 [Abrir User Flow (PDF)](../blob/main/docs/user-flow.pdf)
+> ### 👉 [Abrir User Flow (PDF)](../blob/main/docs/User_Flow.pdf)
 
 ---
 
 ## 📁 Ubicación en el repositorio
 Strooke/
 └── docs/
-    └── user-flow.pdf
+    └── User_Flow.pdf
 ```
 
 ---
