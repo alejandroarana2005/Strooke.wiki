@@ -1,4 +1,4 @@
-# 📅 Planificación de Sprints — CapStore
+# 📅 Planificación de Sprints — Strooke
 
 ## Configuración General de Sprints
 
