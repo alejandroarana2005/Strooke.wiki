@@ -4,7 +4,7 @@ El diagrama oficial del User Flow fue elaborado por el equipo y se encuentra dis
 
 ## 📄 Ver diagrama
 
-> ### 👉 [[Abrir User Flow (PDF)](https://claude.ai/blob/main/docs/User_Flow.pdf)](../blob/main/docs/User_Flow.pdf)
+> ### 👉 [[Abrir User Flow (PDF)](../blob/main/docs/User_Flow.pdf)
 
 ---
 
