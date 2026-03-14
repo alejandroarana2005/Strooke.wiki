@@ -93,7 +93,7 @@ Cierra #HU-XX
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/tu-org/capstore.git
+git clone https://github.com/tu-org/Strooke.git
 
 # Crear rama para nueva feature
 git checkout develop
