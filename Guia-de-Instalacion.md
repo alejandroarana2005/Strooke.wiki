@@ -16,7 +16,7 @@ Asegúrate de tener instalado en tu máquina:
 ## Paso 1 — Clonar el Repositorio
 
 ```bash
-git clone https://github.com/tu-org/capstore.git
+git clone https://github.com/tu-org/Strooke.git
 cd capstore
 ```
 
@@ -28,7 +28,7 @@ cd capstore
 2. Crea la base de datos:
 
 ```sql
-CREATE DATABASE capstore_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE strooke_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
 
 ---
@@ -52,7 +52,7 @@ Edita el archivo `.env` con tus credenciales:
 PORT=3001
 DB_HOST=localhost
 DB_PORT=3306
-DB_NAME=capstore_db
+DB_NAME=strooke_db
 DB_USER=root
 DB_PASSWORD=tu_password_mysql
 JWT_SECRET=capstore_secret_key_muy_larga_2024
