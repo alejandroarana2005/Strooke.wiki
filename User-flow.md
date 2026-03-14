@@ -1,5 +1,4 @@
-# 🔄 User Flow — CapStore
-
+# 🔄 User Flow — Strooke
 El diagrama oficial del User Flow fue elaborado por el equipo y se encuentra disponible como archivo PDF en el repositorio.
 
 ## 📄 Ver diagrama
