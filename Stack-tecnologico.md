@@ -47,7 +47,7 @@
 ## Estructura del Repositorio
 
 ```
-capstore/
+Strooke/
 ├── client/                  # Frontend React
 │   ├── src/
 │   │   ├── components/      # Componentes reutilizables
