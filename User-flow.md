@@ -16,4 +16,4 @@ Strooke/
 
 ---
 
-*Elaborado por el equipo CapStore — Avance 1: Análisis y Diseño del Sistema*
+*Elaborado por el equipo Strooke— Avance 1: Análisis y Diseño del Sistema*
