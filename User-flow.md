@@ -9,7 +9,9 @@ El diagrama oficial del User Flow fue elaborado por el equipo y se encuentra dis
 
 ## 📁 Ubicación en el repositorio
 Strooke/
+
 └── docs/
+
     └── User_Flow.pdf
 ```
 
