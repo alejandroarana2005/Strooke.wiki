@@ -5,23 +5,23 @@
 | Parámetro | Valor |
 |-----------|-------|
 | **Duración de Sprint** | 2 semanas (14 días) |
-| **Equipo** | 5 personas |
-| **Metodología** | Scrum adaptado (académico) |
+| **Equipo** | 4 personas |
+| **Metodología** | Scrum |
 | **Herramienta de gestión** | GitHub Projects (tablero Kanban) |
-| **Reuniones** | Daily asíncrono (comentario en GitHub) + Revisión semanal |
+| **Reuniones** | Diarias (Asincronicas) + Revisión semanal |
 
 ### Columnas del Tablero Kanban
 
 ```
-📋 Backlog → 🔜 To Do (Sprint) → 🔄 In Progress → 👀 In Review → ✅ Done
+Backlog →  To Do (Sprint) →  In Progress →  In Review →  Done
 ```
 
 ---
 
 # 🏃 SPRINT 1 — Análisis y Diseño del Sistema
 
-**📅 Período:** Semanas 1 y 2
-**🎯 Objetivo:** Documentar, analizar y diseñar el sistema completo antes de comenzar el desarrollo. Este sprint corresponde al **Avance 1** del curso.
+** Período:** Semanas 1 y 2
+** Objetivo:** Documentar, analizar y diseñar el sistema completo antes de comenzar el desarrollo. Este sprint corresponde al **Avance 1** del curso.
 
 > Al final del Sprint 1, el equipo debe tener toda la documentación lista: requerimientos, diseño, diagramas, mockups y actas firmadas.
 
@@ -117,10 +117,10 @@ Para dar el Sprint 1 por completado se debe cumplir:
 
 ---
 
-# 🏃 SPRINT 2 — Desarrollo del Sistema
+# SPRINT 2 — Desarrollo del Sistema
 
-**📅 Período:** Semanas 3 y 4
-**🎯 Objetivo:** Implementar el sistema completo: autenticación, catálogo, carrito, compra con PSE, trazabilidad de envíos, notificaciones y panel administrativo.
+** Período:** Semanas 3 y 4
+** Objetivo:** Implementar el sistema completo: autenticación, catálogo, carrito, compra con PSE, trazabilidad de envíos, notificaciones y panel administrativo.
 
 > Al final del Sprint 2, debe ser posible: registrarse, iniciar sesión, ver el catálogo, realizar una compra con PSE, rastrear el pedido y gestionarlo desde el panel admin.
 
