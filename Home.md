@@ -29,6 +29,7 @@
 | [📝 Actas de Reunión](./Actas-de-Reunion) | Reuniones con cliente y equipo |
 | [🚀 Guía de Instalación](./Guia-de-Instalacion) | Cómo correr el proyecto localmente |
 | [🤝 Convenciones de Git](./Convenciones-Git) | Ramas, commits y PRs |
+| [💵 Estimación de costos](./Estimacion-Costos) | cálculo de recursos financieros, materiales y de tiempo requeridos |
 
 ---
 
