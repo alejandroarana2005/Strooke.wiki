@@ -56,9 +56,3 @@ Administrar el contenido de la plataforma y garantizar el correcto funcionamient
 ### 🎯 Objetivo
 
 Garantizar que las transacciones se realicen de forma **segura y confiable**.
-
----
-
-## 📌 Nota
-
-> Estos actores fueron identificados a partir de la entrevista realizada con el cliente, permitiendo definir las principales interacciones del sistema.
