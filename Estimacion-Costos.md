@@ -2,9 +2,6 @@
 
 Estimación de recursos financieros, materiales y de tiempo requeridos para el desarrollo del proyecto. Los costos se calculan con base en tarifas reales de mercado para desarrolladores junior en Colombia.
 
-> **Tasa de cambio de referencia:** 1 USD = $4.200 COP
-> **Tarifa base:** $15 USD/hora = $63.000 COP/hora (desarrollador junior)
-
 ---
 
 ## 1. Recursos Humanos
