@@ -7,7 +7,7 @@ Los diagramas UML modelan la estructura y el comportamiento del sistema desde un
 | Diagrama | Tipo | Enlace |
 |----------|------|--------|
 | Casos de uso | UML | [Abrir PDF](../blob/main/docs/Uml_Diagrama_Casos_De_Uso.pdf) |
-| Diagrama de clases | UML | [Abrir PDF](../blob/main/docs/UML_Diagrama_De_Clases.pdf) |
+| Diagrama de clases | UML | [Abrir PDF](../blob/main/docs/UML_Diagrama_de_Clases.pdf) |
 | Diagramas de secuencia | UML | [Abrir PDF](../blob/main/docs/UML_Diagramas_De_Secuencia.pdf) |
 
 ---
