@@ -13,7 +13,6 @@ Estimación de recursos financieros, materiales y de tiempo requeridos para el d
 
 | Rol | Horas Sprint 1 | Horas Sprint 2 | Total Horas |
 |-----|---------------|---------------|-------------|
-| Product Owner | 20h | 10h | 30h |
 | Líder de Proyecto / Fullstack | 25h | 40h | 65h |
 | Frontend Developer | 20h | 50h | 70h |
 | Backend Developer | 15h | 45h | 60h |
@@ -28,11 +27,11 @@ Estimación de recursos financieros, materiales y de tiempo requeridos para el d
 | Rol | Total Horas | Valor/Hora (COP) | Costo Total (COP) |
 |-----|-------------|-----------------|-------------------|
 | Product Owner | 30h | $16.530 | $495.900 |
-| Líder de Proyecto / Fullstack | 65h | $16.530 | $1.074.450 |
-| Frontend Developer | 70h | $16.530 | $1.157.100 |
+| Líder de Proyecto / Fullstack | 65h | $20.833 | $1.354.166 |
+| Frontend Developer | 70h | $12.500 | $875.000 |
 | Backend Developer | 60h | $16.530 | $991.800 |
 | Base de Datos / QA | 55h | $16.530 | $909.150 |
-| **TOTAL RECURSO HUMANO** | **280h** | | **$4.628.400** |
+| **TOTAL RECURSO HUMANO** | **280h** | | **$4.625.795** |
  
 > **Nota:** Al ser un proyecto universitario, el equipo no recibe remuneración. Este cálculo representa el **valor comercial estimado** del trabajo realizado.
 
@@ -93,28 +92,15 @@ Estimación de recursos financieros, materiales y de tiempo requeridos para el d
  
 | Categoría | Costo (COP) | % del Total |
 |-----------|-------------|-------------|
-| Recurso Humano | $4.628.400 | 92,5% |
+| Recurso Humano | $4.625.795 | 92,5% |
 | Infraestructura y Hosting | $42.000 | 0,8% |
 | Materiales y Recursos físicos | $330.000 | 6,6% |
 | Herramientas y Software | $0 | 0% |
-| **TOTAL DEL PROYECTO** | **$5.000.400** | **100%** |
+| **TOTAL DEL PROYECTO** | **$4.997.00** | **100%** |
 
 ---
 
-## 6. Cronograma de Inversión
-
-| Período | Actividad | Costo (COP) |
-|---------|-----------|-------------|
-| Semana 1-2 (Sprint 1) | Análisis, diseño, documentación | $6.300.000 |
-| Semana 3-4 (Sprint 2) | Desarrollo, pruebas, despliegue | $11.340.000 |
-| Mes 1 | Hosting Railway | $21.000 |
-| Mes 2 | Hosting Railway | $21.000 |
-| Durante el proyecto | Materiales | $330.000 |
-| **TOTAL** | | **$18.012.000** |
-
----
-
-## 7. Consideraciones Finales
+## 6. Consideraciones 
 
 **Costos no incluidos por ser proyecto académico:**
 - Licencias de software empresarial
