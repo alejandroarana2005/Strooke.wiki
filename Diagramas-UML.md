@@ -1,8 +1,8 @@
-# 📐 Diagramas UML — Strooke
+#  Diagramas UML — Strooke
 
 Los diagramas UML modelan la estructura y el comportamiento del sistema desde una perspectiva técnica.
 
-## 📄 Ver documentos
+##  Ver documentos
 
 | Diagrama | Tipo | Enlace |
 |----------|------|--------|
@@ -12,7 +12,7 @@ Los diagramas UML modelan la estructura y el comportamiento del sistema desde un
 
 ---
 
-## 📁 Ubicación en el repositorio
+##  Ubicación en el repositorio
 
 ```
 Strooke/
@@ -24,4 +24,3 @@ Strooke/
 
 ---
 
-*Elaborado por el equipo Strooke — Avance 1: Análisis y Diseño del Sistema*
