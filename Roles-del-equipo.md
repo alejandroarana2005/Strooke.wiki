@@ -1,4 +1,4 @@
-# 👥 Roles del Equipo
+#  Roles del Equipo
 
 ## Estructura del Equipo (4 personas)
 
