@@ -4,8 +4,8 @@
 
 | Rol | Integrante | GitHub | Responsabilidades Principales |
 |-----|-----------|--------|-------------------------------|
-| **Líder de Proyecto / Scrum-Master** | Alejandro Arana Fernandez | @alejandroarana2005 | Coordinación del equipo, integración frontend-backend, revisión de PRs, documentación general, resolución de conflictos técnicos |
-| **Frontend Developer / Product Owner** | Juan Miguel Robayo Diaz | @Juanmird-22 | Desarrollo de interfaces con React + Tailwind, responsividad, experiencia de usuario , documentación general , representar la visión del cliente, validar que el producto cumpla los objetivos de negocio |
+| **Líder de Proyecto / Frontend Developer** | Alejandro Arana Fernandez | @alejandroarana2005 | Coordinación del equipo, integración frontend-backend, revisión de PRs, documentación general, resolución de conflictos técnicos |
+| **Product Owner** | Juan Miguel Robayo Diaz | @Juanmird-22 | Desarrollo de interfaces con React + Tailwind, responsividad, experiencia de usuario , documentación general , representar la visión del cliente, validar que el producto cumpla los objetivos de negocio |
 | **Backend Developer** | Jhoan Ortiz Parra | @jhoanortiz-rgb | API REST con Express, autenticación JWT, lógica de negocio, notificaciones con Nodemailer |
 | **BD + QA** | Sergio Andrés Martínez Aroca | @sergiomartinez77 | Diseño del esquema MySQL, migraciones con Sequelize, seeders de datos de prueba, pruebas funcionales |
 
@@ -13,7 +13,7 @@
 
 ## Responsabilidades Detalladas
 
-### 🎯 Product Owner 
+###  Product Owner 
 
 **Visión del producto:**
 
@@ -38,7 +38,7 @@
 
 ---
 
-### 🏆 Líder de Proyecto / Fullstack
+###  Líder de Proyecto / Fullstack
 
 **Gestión del proyecto:**
 - Coordinar reuniones del equipo (semanales y daily asíncronos).
@@ -55,7 +55,7 @@
 
 ---
 
-### 🎨 Frontend Developer
+###  Frontend Developer
 
 **Responsabilidades:**
 - Configurar React + Vite + Tailwind CSS.
@@ -75,7 +75,7 @@
 
 ---
 
-### ⚙️ Backend Developer
+### Backend Developer
 
 **Responsabilidades:**
 - Configurar Node.js + Express con estructura MVC.
@@ -95,7 +95,7 @@
 
 ---
 
-### 🗄️ Base de Datos + QA
+###  Base de Datos + QA
 
 **Base de Datos:**
 - Diseñar el modelo entidad-relación.
