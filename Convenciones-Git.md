@@ -1,4 +1,4 @@
-# 🤝 Convenciones de Git
+#  Convenciones de Git
 
 ## Estrategia de Ramas (Git Flow Simplificado)
 
