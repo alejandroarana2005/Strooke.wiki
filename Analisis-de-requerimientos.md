@@ -194,17 +194,17 @@ Las historias de usuario siguen el formato: **Como** `[rol]` **quiero** `[accion
  
 ## 3. Requerimientos No Funcionales
  
-| ID | Categoria | Requerimiento | Metrica |
-|----|-----------|--------------|---------|
-| RNF-01 | Rendimiento | Paginas principales cargan en menos de 3 segundos | Conexion 10 Mbps |
-| RNF-02 | Rendimiento | Soporta al menos 50 usuarios concurrentes | Prueba de carga basica |
-| RNF-03 | Seguridad | Contrasenias almacenadas con hash bcrypt | No texto plano |
-| RNF-04 | Seguridad | Comunicacion por HTTPS | Certificado SSL |
-| RNF-05 | Seguridad | Proteccion contra SQL Injection y XSS | ORM + sanitizacion |
-| RNF-06 | Seguridad | Panel admin protegido por autenticacion y rol | Middleware de autorizacion |
-| RNF-07 | Usabilidad | Interfaz intuitiva sin experiencia tecnica | Navegacion sin manual |
-| RNF-08 | Usabilidad | Sistema completamente responsivo | Probado en 3 breakpoints |
-| RNF-09 | Disponibilidad | Disponibilidad del 95% en entorno academico | Monitoreo basico |
-| RNF-10 | Escalabilidad | Arquitectura modular para nuevos modulos | Separacion de capas |
-| RNF-11 | Mantenibilidad | Codigo documentado con convenciones del stack | README actualizado |
-| RNF-12 | Mantenibilidad | Control de versiones con commits descriptivos | Git con ramas por feature |
+| ID | Categoria | Requerimiento |
+|----|-----------|--------------|
+| RNF-01 | Rendimiento | Paginas principales cargan en menos de 3 segundos |
+| RNF-02 | Rendimiento | Soporta al menos 50 usuarios concurrentes |
+| RNF-03 | Seguridad | Contrasenias almacenadas con hash bcrypt |
+| RNF-04 | Seguridad | Comunicacion por HTTPS |
+| RNF-05 | Seguridad | Proteccion contra SQL Injection y XSS |
+| RNF-06 | Seguridad | Panel admin protegido por autenticacion y rol |
+| RNF-07 | Usabilidad | Interfaz intuitiva sin experiencia tecnica |
+| RNF-08 | Usabilidad | Sistema completamente responsivo |
+| RNF-09 | Disponibilidad | Disponibilidad del 95% en entorno academico |
+| RNF-10 | Escalabilidad | Arquitectura modular para nuevos modulos |
+| RNF-11 | Mantenibilidad | Codigo documentado con convenciones del stack |
+| RNF-12 | Mantenibilidad | Control de versiones con commits descriptivos |
