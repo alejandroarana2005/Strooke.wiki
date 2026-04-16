@@ -1,8 +1,8 @@
-# 📝 Actas de Reunión — Strooke
+#  Actas de Reunión — Strooke
 
 Las actas de reunión documentan los encuentros realizados con el cliente y el equipo durante el desarrollo del proyecto.
 
-## 📄 Ver documentos
+##  Ver documentos
 
 | Acta | Fecha | Participantes | Enlace |
 |------|-------|---------------|--------|
@@ -10,7 +10,7 @@ Las actas de reunión documentan los encuentros realizados con el cliente y el e
 
 ---
 
-## 📁 Ubicación en el repositorio
+##  Ubicación en el repositorio
 
 ```
 Strooke/
