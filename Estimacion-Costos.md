@@ -1,4 +1,4 @@
-# 💰 Estimación de costos — Strooke
+#  Estimación de costos — Strooke
 
 Estimación de recursos financieros, materiales y de tiempo requeridos para el desarrollo del proyecto. Los costos se calculan con base en tarifas reales de mercado para desarrolladores junior en Colombia.
 
@@ -117,5 +117,5 @@ Si el proyecto pasara a un entorno de producción comercial, los costos adiciona
 
 ---
 
-*Estimación elaborada por el equipo Strooke — Avance 1: Análisis y Diseño del Sistema*
+
 
