@@ -1,11 +1,11 @@
-# 🧢 Strooke — Plataforma Web para Venta y Distribución de Gorras
+# Strooke — Plataforma Web para Venta y Distribución de Gorras
 
 > **Universidad de Ibagué - Ingeniería de software II**
 > Repositorio oficial | Equipo de desarrollo | Avance académico
 
 ---
 
-## 📌 ¿Qué es Strooke?
+## ¿Qué es Strooke?
 
 **Strooke** es una plataforma de comercio electrónico, orientada a la venta y distribución de gorras. El sistema simula un e-commerce completo con gestión de usuarios, catálogo dinámico, carrito de compras, trazabilidad de envíos y panel administrativo.
 
@@ -13,38 +13,38 @@
 
 ---
 
-## 🗂️ Índice de la Wiki
+## Índice de la Wiki
 
 | Sección | Descripción |
 |---------|-------------|
-| [📋 Análisis de Requerimientos](./Analisis-de-Requerimientos) | Historias de usuario, RF y RNF |
-| [🎭 Actores y Roles del Sistema](./Actores-y-Roles) | Descripción de roles: Admin y Cliente |
-| [🔄 User Flow](./User-Flow) | Flujos de navegación del sistema |
-| [🖼️ Mockups y Pantallas](./Mockups) | Descripción de pantallas principales |
-| [📐 Diagramas UML](./Diagramas-UML) | Casos de uso, clases y secuencia |
-| [⚙️ Stack Tecnológico](./Stack-Tecnologico) | Tecnologías y justificación |
-| [👥 Roles del Equipo](./Roles-del-Equipo) | Integrantes y responsabilidades |
-| [📅 Sprints y Planificación](./Planificacion-Sprints) | Sprint 1 y Sprint 2 detallados |
-| [📊 Gestión de Riesgos](./Gestion-de-Riesgos) | Matriz de riesgos del proyecto |
-| [📝 Actas de Reunión](./Actas-de-Reunion) | Reuniones con cliente y equipo |
-| [🚀 Guía de Instalación](./Guia-de-Instalacion) | Cómo correr el proyecto localmente |
-| [🤝 Convenciones de Git](./Convenciones-Git) | Ramas, commits y PRs |
-| [💵 Estimación de costos](./Estimacion-Costos) | cálculo de recursos financieros, materiales y de tiempo requeridos |
+| [ Análisis de Requerimientos](./Analisis-de-Requerimientos) | Historias de usuario, RF y RNF |
+| [ Actores y Roles del Sistema](./Actores-y-Roles) | Descripción de roles: Admin y Cliente |
+| [ User Flow](./User-Flow) | Flujos de navegación del sistema |
+| [ Mockups y Pantallas](./Mockups) | Descripción de pantallas principales |
+| [ Diagramas UML](./Diagramas-UML) | Casos de uso, clases y secuencia |
+| [ Stack Tecnológico](./Stack-Tecnologico) | Tecnologías y justificación |
+| [ Roles del Equipo](./Roles-del-Equipo) | Integrantes y responsabilidades |
+| [ Sprints y Planificación](./Planificacion-Sprints) | Sprint 1 y Sprint 2 detallados |
+| [ Gestión de Riesgos](./Gestion-de-Riesgos) | Matriz de riesgos del proyecto |
+| [ Actas de Reunión](./Actas-de-Reunion) | Reuniones con cliente y equipo |
+| [ Guía de Instalación](./Guia-de-Instalacion) | Cómo correr el proyecto localmente |
+| [ Convenciones de Git](./Convenciones-Git) | Ramas, commits y PRs |
+| [ Estimación de costos](./Estimacion-Costos) | cálculo de recursos financieros, materiales y de tiempo requeridos |
 
 ---
 
-## 👥 Equipo de Desarrollo
+## Equipo de Desarrollo
 
 | Nombre | Rol | GitHub |
 |--------|-----|--------|
-| ALEJANDRO ARANA FERNANDEZ 2220232039 | Líder de Proyecto / Scrum-Master| @alejandroarana2005 |
+| ALEJANDRO ARANA FERNANDEZ 2220232039 | Líder de Proyecto / Front-End| @alejandroarana2005 |
 | JUAN MIGUEL ROBAYO DIAZ 2220232004 | Product Owner | @Juanmird-22|
 | JHOAN ORTIZ PARRA | Backend Developer | @jhoanortiz-rgb|
 | SERGIO ANDRES | Base de Datos / QA | @sergiomartinez77|
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 ```
 Frontend   → React + Vite + Tailwind CSS
@@ -56,5 +56,5 @@ Deploy     → Vercel (FE) + Railway (BE)
 
 ---
 
-*Última actualización: Avance 1 — Análisis y Diseño del Sistema*
+
 
