@@ -173,11 +173,11 @@ Los mockups describen visualmente las pantallas principales del sistema. El dise
 **Elementos de la pantalla:**
 - Número de pedido y número de guía simulado
 - Línea de tiempo vertical con los 5 estados:
-  1. Pedido confirmado ✅
-  2. En preparación ✅
-  3. Enviado ✅
-  4. En camino 🔄 (estado actual)
-  5. Entregado ⏳ (pendiente)
+  1. Pedido confirmado 
+  2. En preparación 
+  3. Enviado 
+  4. En camino  (estado actual)
+  5. Entregado  (pendiente)
 - Cada estado muestra fecha y hora del cambio
 - Detalle del pedido: productos, cantidades y total pagado
 
