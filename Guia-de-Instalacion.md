@@ -1,4 +1,4 @@
-# 🚀 Guía de Instalación Local
+# Guía de Instalación Local
 
 ## Prerrequisitos
 
