@@ -1,8 +1,5 @@
 # Strooke — Plataforma Web para Venta y Distribución de Gorras
 
-> **Universidad de Ibagué - Ingeniería de software II**
-> Repositorio oficial | Equipo de desarrollo | Avance académico
-
 ---
 
 ## ¿Qué es Strooke?
