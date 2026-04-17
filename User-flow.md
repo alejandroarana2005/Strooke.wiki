@@ -1,14 +1,14 @@
-# 🔄 User Flow — Strooke
+#  User Flow — Strooke
 
 El diagrama oficial del User Flow fue elaborado por el equipo y se encuentra disponible como archivo PDF en el repositorio.
 
-## 📄 Ver diagrama
+##  Ver diagrama
 
-> ### 👉 [[Abrir User Flow (PDF)](../blob/main/docs/User_Flow.pdf)
+> ###  [Abrir User Flow (PDF)](../blob/main/docs/User_Flow.pdf)
 
 ---
 
-## 📁 Ubicación en el repositorio
+##  Ubicación en el repositorio
 
 ```
 capstore/
