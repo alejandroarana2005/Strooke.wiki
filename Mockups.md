@@ -1,4 +1,4 @@
-# 🖼️ Mockups — Strooke
+#  Mockups — Strooke
 
 Los mockups describen visualmente las pantallas principales del sistema. El diseño sigue un estilo **oscuro, minimalista y urbano**, inspirado en tiendas de streetwear colombianas.
 
@@ -6,7 +6,7 @@ Los mockups describen visualmente las pantallas principales del sistema. El dise
 
 ---
 
-## 🎨 Diseño Oficial en Figma
+##  Diseño Oficial en Figma
 
 > ### 👉 [Ver Mockups en Figma](https://www.figma.com/make/RbShT7FF3BIIq6sWwJFAM5/Strooke?t=PKzMqX85sNGtKKQl-1)
 
