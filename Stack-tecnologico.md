@@ -40,12 +40,12 @@ Strooke/
 │   ├── routes/              # Definición de rutas
 │   ├── middleware/          # Auth, validación, errores
 │   ├── config/              # Configuración DB, JWT
+|   ├── seeders/             
 │   └── package.json
 │
 ├── docs/                    # Documentación adicional
-│   ├── diagrams/            # UML exportados
-│   └── mockups/             # Capturas de Figma
-│
+│   
+│  
 ├── .github/
 │   └── PULL_REQUEST_TEMPLATE.md
 │
@@ -60,13 +60,13 @@ Strooke/
 ### Backend (`server/.env`)
 ```env
 PORT=3001
+FRONTEND_URL=http://localhost:5173
 DB_HOST=localhost
 DB_PORT=3306
-DB_NAME=capstore_db
+DB_NAME=strooke_db
 DB_USER=root
 DB_PASSWORD=tu_password
 JWT_SECRET=tu_clave_secreta_muy_larga
-JWT_EXPIRES_IN=7d
 EMAIL_USER=tu_correo@gmail.com
 EMAIL_PASS=tu_app_password
 NODE_ENV=development
