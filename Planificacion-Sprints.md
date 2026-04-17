@@ -148,48 +148,48 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
 | T-029 | Crear base de datos MySQL (strooke_db) | BD/QA |
 | T-030 | Configurar Sequelize y conexión a MySQL | BD/QA |
 | T-031 | Configurar variables de entorno (.env) | Backend |
-| T-032 | Configurar GitHub Projects con tablero Kanban | Líder |
+
  
 ###  Autenticación (HU-01, HU-02, HU-03) — Día 2-8
  
 | # | Tarea | Responsable |
 |---|-------|-------------|
-| T-033 | Crear modelo `Usuario` en Sequelize | BD/QA |
-| T-034 | Endpoint POST `/api/auth/register` con bcrypt | Backend |
-| T-035 | Endpoint POST `/api/auth/login` con JWT | Backend |
-| T-036 | Endpoint POST `/api/auth/forgot-password` con Nodemailer | Backend |
-| T-037 | Middleware de autenticación JWT | Líder | 
-| T-038 | Middleware de autorización por roles | Líder |
-| T-039 | Pantalla de Registro (formulario + validación) | Frontend |
-| T-040 | Pantalla de Login (formulario + manejo de token) | Frontend |
-| T-041 | Pantalla de Recuperación de contraseña | Frontend |
-| T-042 | AuthContext en React | Frontend |
-| T-043 | Rutas protegidas (PrivateRoute) | Frontend |
+| T-034 | Crear modelo `Usuario` en Sequelize | BD/QA |
+| T-035 | Endpoint POST `/api/auth/register` con bcrypt | Backend |
+| T-036 | Endpoint POST `/api/auth/login` con JWT | Backend |
+| T-037 | Endpoint POST `/api/auth/forgot-password` con Nodemailer | Backend |
+| T-038 | Middleware de autenticación JWT | Líder | 
+| T-039 | Middleware de autorización por roles | Líder |
+| T-040 | Pantalla de Registro (formulario + validación) | Frontend |
+| T-041 | Pantalla de Login (formulario + manejo de token) | Frontend |
+| T-042 | Pantalla de Recuperación de contraseña | Frontend |
+| T-043 | AuthContext en React | Frontend |
+| T-044 | Rutas protegidas (PrivateRoute) | Frontend |
  
 ###  Catálogo de Productos (HU-06, HU-07, HU-08, HU-09) — Día 6-12
  
 | # | Tarea | Responsable |
 |---|-------|-------------|
-| T-044 | Crear modelo `Producto` en Sequelize | BD/QA |
-| T-045 | Crear modelo `Categoria` en Sequelize | BD/QA |
-| T-046 | Seeder con datos de prueba (10-15 gorras) | BD/QA |
-| T-047 | Endpoint GET `/api/productos` con filtros y búsqueda | Backend |
-| T-048 | Endpoint GET `/api/productos/:id` (detalle) | Backend |
-| T-049 | Endpoint GET `/api/categorias` | Backend |
-| T-050 | Landing page | Frontend |
-| T-051 | Página de Catálogo con grid de productos | Frontend |
-| T-052 | Componente de filtros y búsqueda | Frontend |
-| T-053 | Página de Detalle de Producto con galería | Frontend |
-| T-054 | Navbar responsivo con contador de carrito | Frontend |
+| T-045 | Crear modelo `Producto` en Sequelize | BD/QA |
+| T-046 | Crear modelo `Categoria` en Sequelize | BD/QA |
+| T-047 | Seeder con datos de prueba (10-15 gorras) | BD/QA |
+| T-048 | Endpoint GET `/api/productos` con filtros y búsqueda | Backend |
+| T-049 | Endpoint GET `/api/productos/:id` (detalle) | Backend |
+| T-050 | Endpoint GET `/api/categorias` | Backend |
+| T-051 | Landing page | Frontend |
+| T-052 | Página de Catálogo con grid de productos | Frontend |
+| T-053 | Componente de filtros y búsqueda | Frontend |
+| T-054 | Página de Detalle de Producto con galería | Frontend |
+| T-055 | Navbar responsivo con contador de carrito | Frontend |
  
 ###  Pruebas Sprint 2 — Día 12-14
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
-| T-054a | Pruebas funcionales de autenticación | BD/QA |
-| T-054b | Pruebas funcionales del catálogo y filtros | BD/QA |
-| T-054c | Pruebas de responsividad (móvil, tablet, desktop) | BD/QA |
-| T-054d | Corrección de bugs y ajustes finales | Todo el equipo |
+| T-055a | Pruebas funcionales de autenticación | BD/QA |
+| T-055b | Pruebas funcionales del catálogo y filtros | BD/QA |
+| T-055c | Pruebas de responsividad (móvil, tablet, desktop) | BD/QA |
+| T-055d | Corrección de bugs y ajustes finales | Todo el equipo |
  
 ---
  
@@ -293,80 +293,80 @@ CREATE TABLE productos (
  
 | # | Tarea | Responsable |
 |---|-------|-------------|
-| T-055 | CartContext en React | Frontend |
-| T-056 | Sidebar de carrito deslizante | Frontend |
-| T-057 | Lógica: agregar, quitar, modificar cantidad | Frontend |
-| T-058 | Cálculo automático de subtotal y total | Frontend |
-| T-059 | Persistencia del carrito (localStorage) | Frontend |
-| T-060 | Validación de stock al agregar al carrito | Frontend + Líder |
-| T-061 | Crear modelo `Pedido` en Sequelize | BD/QA |
-| T-062 | Crear modelo `DetallePedido` en Sequelize | BD/QA |
-| T-063 | Endpoint POST `/api/pedidos` (crear pedido) | Líder |
-| T-064 | Lógica de generación de número de pedido único | Líder |
-| T-065 | Reducción automática de stock al confirmar pedido | Líder |
-| T-066 | Página de Checkout (dirección + PSE) | Frontend |
-| T-067 | Integración con PSE (ePayco o PlacetoPay sandbox) | Backend |
-| T-068 | Pantalla de resultado de pago (3 estados) | Frontend |
+| T-056 | CartContext en React | Frontend |
+| T-057 | Sidebar de carrito deslizante | Frontend |
+| T-058 | Lógica: agregar, quitar, modificar cantidad | Frontend |
+| T-059 | Cálculo automático de subtotal y total | Frontend |
+| T-060 | Persistencia del carrito (localStorage) | Frontend |
+| T-061 | Validación de stock al agregar al carrito | Frontend + Líder |
+| T-062 | Crear modelo `Pedido` en Sequelize | BD/QA |
+| T-063 | Crear modelo `DetallePedido` en Sequelize | BD/QA |
+| T-064 | Endpoint POST `/api/pedidos` (crear pedido) | Líder |
+| T-065 | Lógica de generación de número de pedido único | Líder |
+| T-066 | Reducción automática de stock al confirmar pedido | Líder |
+| T-067 | Página de Checkout (dirección + PSE) | Frontend |
+| T-068 | Integración con PSE (ePayco o PlacetoPay sandbox) | Backend |
+| T-069 | Pantalla de resultado de pago (3 estados) | Frontend |
  
 ###  Trazabilidad de Envíos (HU-13) — Día 5-10
  
 | # | Tarea | Responsable |
 |---|-------|-------------|
-| T-069 | Crear modelo `HistorialEnvio` en Sequelize | BD/QA |
-| T-070 | Endpoint GET `/api/pedidos/:id/estado` | Backend |
-| T-071 | Generación de número de guía simulado | Backend |
-| T-072 | Endpoint PATCH `/api/admin/pedidos/:id/estado` | Backend |
-| T-073 | Componente Timeline de estados del pedido | Frontend |
-| T-074 | Página de Seguimiento de Pedido | Frontend |
+| T-070 | Crear modelo `HistorialEnvio` en Sequelize | BD/QA |
+| T-071 | Endpoint GET `/api/pedidos/:id/estado` | Backend |
+| T-072 | Generación de número de guía simulado | Backend |
+| T-073 | Endpoint PATCH `/api/admin/pedidos/:id/estado` | Backend |
+| T-074 | Componente Timeline de estados del pedido | Frontend |
+| T-075 | Página de Seguimiento de Pedido | Frontend |
  
 ###  Notificaciones (HU-14) — Día 5-10
  
 | # | Tarea | Responsable |
 |---|-------|-------------|
-| T-075 | Servicio de correo con Nodemailer | Backend |
-| T-076 | Plantilla HTML: confirmación de compra | Backend |
-| T-077 | Plantilla HTML: cambio de estado del pedido | Backend |
-| T-078 | Trigger de correo al confirmar pedido | Líder |
-| T-079 | Trigger de correo al actualizar estado (admin) | Líder |
+| T-076 | Servicio de correo con Nodemailer | Backend |
+| T-077 | Plantilla HTML: confirmación de compra | Backend |
+| T-078 | Plantilla HTML: cambio de estado del pedido | Backend |
+| T-079 | Trigger de correo al confirmar pedido | Líder |
+| T-080 | Trigger de correo al actualizar estado (admin) | Líder |
  
 ###  Perfil e Historial (HU-04, HU-05) — Día 7-11
  
 | # | Tarea | Responsable |
 |---|-------|-------------|
-| T-080 | Endpoint GET `/api/usuarios/perfil` | Backend |
-| T-081 | Endpoint PUT `/api/usuarios/perfil` | Backend |
-| T-082 | Endpoint GET `/api/pedidos/mis-pedidos` | Backend |
-| T-083 | Página de Perfil de Usuario (edición) | Frontend |
-| T-084 | Página de Historial de Compras | Frontend |
+| T-081 | Endpoint GET `/api/usuarios/perfil` | Backend |
+| T-082 | Endpoint PUT `/api/usuarios/perfil` | Backend |
+| T-083 | Endpoint GET `/api/pedidos/mis-pedidos` | Backend |
+| T-084 | Página de Perfil de Usuario (edición) | Frontend |
+| T-085 | Página de Historial de Compras | Frontend |
  
 ###  Panel Admin (HU-15, HU-16, HU-17, HU-18) — Día 6-12
  
 | # | Tarea | Responsable |
 |---|-------|-------------|
-| T-085 | Endpoint POST `/api/admin/productos` (crear) | Backend |
-| T-086 | Endpoint PUT `/api/admin/productos/:id` (editar) | Backend |
-| T-087 | Endpoint DELETE `/api/admin/productos/:id` | Backend |
-| T-088 | Endpoint PATCH `/api/admin/productos/:id/stock` | Backend |
-| T-089 | Endpoint GET `/api/admin/pedidos` (con filtros) | Backend |
-| T-090 | Endpoint GET `/api/admin/estadisticas` | Backend |
-| T-091 | Página Admin — Lista y gestión de productos | Frontend |
-| T-092 | Formulario de creación/edición de producto | Frontend |
-| T-093 | Indicador visual de stock bajo | Frontend |
-| T-094 | Página Admin — Gestión de Pedidos | Frontend |
-| T-095 | Cambio de estado de pedido desde panel admin | Frontend |
-| T-096 | Página Admin — Dashboard con estadísticas | Frontend |
-| T-097 | Gráfica de ventas por período (Recharts) | Frontend |
- 
+| T-086 | Endpoint POST `/api/admin/productos` (crear) | Backend |
+| T-087 | Endpoint PUT `/api/admin/productos/:id` (editar) | Backend |
+| T-088 | Endpoint DELETE `/api/admin/productos/:id` | Backend |
+| T-089 | Endpoint PATCH `/api/admin/productos/:id/stock` | Backend |
+| T-090 | Endpoint GET `/api/admin/pedidos` (con filtros) | Backend |
+| T-091 | Endpoint GET `/api/admin/estadisticas` | Backend |
+| T-092 | Página Admin — Lista y gestión de productos | Frontend |
+| T-093 | Formulario de creación/edición de producto | Frontend |
+| T-094 | Indicador visual de stock bajo | Frontend |
+| T-095 | Página Admin — Gestión de Pedidos | Frontend |
+| T-096 | Cambio de estado de pedido desde panel admin | Frontend |
+| T-097 | Página Admin — Dashboard con estadísticas | Frontend |
+| T-098 | Gráfica de ventas por período (Recharts) | Frontend |
+
 ###  Pruebas Sprint 3 — Día 12-14
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
-| T-098 | Prueba del flujo completo de compra con PSE | BD/QA |
-| T-099 | Prueba de cambio de estados de pedido | BD/QA |
-| T-100 | Prueba de envío de notificaciones | BD/QA |
-| T-101 | Pruebas de seguridad: rutas protegidas, roles | BD/QA |
-| T-102 | Pruebas de responsividad en todas las pantallas nuevas | BD/QA |
-| T-103 | Corrección de bugs y ajustes finales | Todo el equipo |
+| T-099 | Prueba del flujo completo de compra con PSE | BD/QA |
+| T-100 | Prueba de cambio de estados de pedido | BD/QA |
+| T-101 | Prueba de envío de notificaciones | BD/QA |
+| T-102 | Pruebas de seguridad: rutas protegidas, roles | BD/QA |
+| T-103 | Pruebas de responsividad en todas las pantallas nuevas | BD/QA |
+| T-104 | Corrección de bugs y ajustes finales | Todo el equipo |
  
 ---
  
