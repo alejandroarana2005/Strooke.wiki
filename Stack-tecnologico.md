@@ -1,4 +1,4 @@
-# ⚙️ Stack Tecnológico
+#  Stack Tecnológico
 
 ## Tecnologías Seleccionadas y Justificación
 
@@ -17,31 +17,6 @@
 | **Deploy Backend** | Railway | Gratuito en tier académico, soporte nativo para Node.js y MySQL. |
 
 ---
-
-## Arquitectura del Sistema
-
-```
-┌─────────────────────────────────────────────┐
-│                  CLIENTE                     │
-│         React + Vite + Tailwind CSS         │
-│              (Vercel)                        │
-└──────────────────┬──────────────────────────┘
-                   │ HTTP / REST API
-                   │ JWT en headers
-┌──────────────────▼──────────────────────────┐
-│                  SERVIDOR                    │
-│            Node.js + Express                │
-│         Middleware Auth (JWT)               │
-│              (Railway)                       │
-└──────────────────┬──────────────────────────┘
-                   │ Sequelize ORM
-┌──────────────────▼──────────────────────────┐
-│              BASE DE DATOS                   │
-│                 MySQL                        │
-│              (Railway)                       │
-└─────────────────────────────────────────────┘
-```
-
 ---
 
 ## Estructura del Repositorio
