@@ -1,4 +1,4 @@
-# 📊 Gestión de Riesgos
+#  Gestión de Riesgos
 
 ## Matriz de Riesgos del Proyecto
 
