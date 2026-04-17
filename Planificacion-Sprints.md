@@ -1,4 +1,4 @@
-# 📅 Planificación de Sprints — Strooke
+#  Planificación de Sprints — Strooke
  
 ## Configuración General de Sprints
  
@@ -18,10 +18,10 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
  
 ---
  
-# 🏃 SPRINT 1 — Análisis y Diseño del Sistema
+#  SPRINT 1 — Análisis y Diseño del Sistema
  
-**📅 Período:** Semanas 1 y 2
-**🎯 Objetivo:** Documentar, analizar y diseñar el sistema completo antes de comenzar el desarrollo. Este sprint corresponde al **Avance 1** del curso.
+** Período:** Semanas 1 y 2
+** Objetivo:** Documentar, analizar y diseñar el sistema completo antes de comenzar el desarrollo. Este sprint corresponde al **Avance 1** del curso.
  
 > Al final del Sprint 1, el equipo debe tener toda la documentación lista: requerimientos, diseño, diagramas, mockups y actas firmadas.
  
@@ -50,7 +50,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
  
 ## Tareas del Sprint 1
  
-### 📋 Análisis de Requerimientos — Día 1-4
+###  Análisis de Requerimientos — Día 1-4
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -61,7 +61,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
 | T-005 | Listar requerimientos no funcionales con métricas | Product Owner | ✅ |
 | T-006 | Definir actores y roles del sistema | Product Owner | ✅ |
  
-### 🔄 Diseño del Sistema — Día 3-8
+###  Diseño del Sistema — Día 3-8
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -102,22 +102,22 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
  
 ## Criterios de Aceptación del Sprint 1
  
-1. ✅ El acta de reunión con el cliente está firmada y subida al repositorio.
-2. ✅ Las 18 historias de usuario tienen criterios de aceptación definidos.
-3. ✅ Los diagramas UML (casos de uso, clases y secuencia) están completos.
-4. ✅ Los mockups de las 9 pantallas están diseñados en Figma.
-5. ✅ El User Flow cubre los 4 flujos principales del sistema.
-6. ✅ La Wiki tiene todas las páginas documentadas con sus enlaces.
-7. ✅ El repositorio tiene la estructura de carpetas correcta.
-8. ✅ El entorno de desarrollo (React + Node.js) está configurado y funcionando.
+1.  El acta de reunión con el cliente está firmada y subida al repositorio.
+2.  Las 18 historias de usuario tienen criterios de aceptación definidos.
+3.  Los diagramas UML (casos de uso, clases y secuencia) están completos.
+4.  Los mockups de las 9 pantallas están diseñados en Figma.
+5.  El User Flow cubre los 4 flujos principales del sistema.
+6.  La Wiki tiene todas las páginas documentadas con sus enlaces.
+7.  El repositorio tiene la estructura de carpetas correcta.
+8.  El entorno de desarrollo (React + Node.js) está configurado y funcionando.
 ---
  
 ---
  
-# 🏃 SPRINT 2 — Autenticación y Catálogo
+#  SPRINT 2 — Autenticación y Catálogo
  
-**📅 Período:** Semanas 3 y 4
-**🎯 Objetivo:** Configurar la base de datos, implementar el sistema de autenticación completo y desarrollar el catálogo de productos con filtros, búsqueda y detalle.
+** Período:** Semanas 3 y 4
+** Objetivo:** Configurar la base de datos, implementar el sistema de autenticación completo y desarrollar el catálogo de productos con filtros, búsqueda y detalle.
  
 > Al final del Sprint 2, debe ser posible: registrarse, iniciar sesión, recuperar contraseña, ver el catálogo con filtros, ver el detalle de un producto y navegar con un navbar responsivo.
  
@@ -141,7 +141,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
  
 ## Tareas Técnicas del Sprint 2
  
-### 🔧 Configuración Inicial — Día 1-2
+###  Configuración Inicial — Día 1-2
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -150,7 +150,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
 | T-031 | Configurar variables de entorno (.env) | Backend | ⏳ |
 | T-032 | Configurar GitHub Projects con tablero Kanban | Líder | ⏳ |
  
-### 🔐 Autenticación (HU-01, HU-02, HU-03) — Día 2-8
+###  Autenticación (HU-01, HU-02, HU-03) — Día 2-8
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -166,7 +166,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
 | T-042 | AuthContext en React | Frontend | ⏳ |
 | T-043 | Rutas protegidas (PrivateRoute) | Frontend | ⏳ |
  
-### 🧢 Catálogo de Productos (HU-06, HU-07, HU-08, HU-09) — Día 6-12
+###  Catálogo de Productos (HU-06, HU-07, HU-08, HU-09) — Día 6-12
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -182,7 +182,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
 | T-053 | Página de Detalle de Producto con galería | Frontend | ⏳ |
 | T-054 | Navbar responsivo con contador de carrito | Frontend | ⏳ |
  
-### 🧪 Pruebas Sprint 2 — Día 12-14
+###  Pruebas Sprint 2 — Día 12-14
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -234,14 +234,14 @@ CREATE TABLE productos (
  
 ## Criterios de Aceptación del Sprint 2
  
-1. ✅ Un usuario puede registrarse y recibir confirmación.
-2. ✅ Un usuario puede iniciar sesión y el sistema lo redirige según su rol.
-3. ✅ Un usuario puede solicitar recuperación de contraseña.
-4. ✅ Las rutas protegidas bloquean el acceso a usuarios no autenticados.
-5. ✅ El catálogo muestra productos con imagen, nombre y precio.
-6. ✅ Se puede filtrar por categoría y buscar por nombre.
-7. ✅ El detalle del producto muestra galería, descripción, tallas y stock.
-8. ✅ El navbar es responsivo y funciona en móvil, tablet y desktop.
+1.  Un usuario puede registrarse y recibir confirmación.
+2.  Un usuario puede iniciar sesión y el sistema lo redirige según su rol.
+3.  Un usuario puede solicitar recuperación de contraseña.
+4.  Las rutas protegidas bloquean el acceso a usuarios no autenticados.
+5.  El catálogo muestra productos con imagen, nombre y precio.
+6.  Se puede filtrar por categoría y buscar por nombre.
+7.  El detalle del producto muestra galería, descripción, tallas y stock.
+8.  El navbar es responsivo y funciona en móvil, tablet y desktop.
 ---
  
 ## Distribución de Trabajo — Sprint 2
@@ -258,10 +258,10 @@ CREATE TABLE productos (
  
 ---
  
-# 🏃 SPRINT 3 — Carrito, Compras, Envíos y Panel Admin
+#  SPRINT 3 — Carrito, Compras, Envíos y Panel Admin
  
-**📅 Período:** Semanas 5 y 6
-**🎯 Objetivo:** Implementar el flujo completo de compra con PSE, trazabilidad de envíos, notificaciones automáticas, perfil de usuario e historial, y el panel administrativo completo.
+** Período:** Semanas 5 y 6
+** Objetivo:** Implementar el flujo completo de compra con PSE, trazabilidad de envíos, notificaciones automáticas, perfil de usuario e historial, y el panel administrativo completo.
  
 > Al final del Sprint 3, debe ser posible: agregar productos al carrito, realizar una compra con PSE, rastrear el pedido, recibir notificaciones y gestionar todo desde el panel admin.
  
@@ -308,7 +308,7 @@ CREATE TABLE productos (
 | T-067 | Integración con PSE (ePayco o PlacetoPay sandbox) | Backend | ⏳ |
 | T-068 | Pantalla de resultado de pago (3 estados) | Frontend | ⏳ |
  
-### 📍 Trazabilidad de Envíos (HU-13) — Día 5-10
+###  Trazabilidad de Envíos (HU-13) — Día 5-10
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -319,7 +319,7 @@ CREATE TABLE productos (
 | T-073 | Componente Timeline de estados del pedido | Frontend | ⏳ |
 | T-074 | Página de Seguimiento de Pedido | Frontend | ⏳ |
  
-### 🔔 Notificaciones (HU-14) — Día 5-10
+###  Notificaciones (HU-14) — Día 5-10
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -329,7 +329,7 @@ CREATE TABLE productos (
 | T-078 | Trigger de correo al confirmar pedido | Líder | ⏳ |
 | T-079 | Trigger de correo al actualizar estado (admin) | Líder | ⏳ |
  
-### 👤 Perfil e Historial (HU-04, HU-05) — Día 7-11
+###  Perfil e Historial (HU-04, HU-05) — Día 7-11
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -339,7 +339,7 @@ CREATE TABLE productos (
 | T-083 | Página de Perfil de Usuario (edición) | Frontend | ⏳ |
 | T-084 | Página de Historial de Compras | Frontend | ⏳ |
  
-### ⚙️ Panel Admin (HU-15, HU-16, HU-17, HU-18) — Día 6-12
+###  Panel Admin (HU-15, HU-16, HU-17, HU-18) — Día 6-12
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -357,7 +357,7 @@ CREATE TABLE productos (
 | T-096 | Página Admin — Dashboard con estadísticas | Frontend | ⏳ |
 | T-097 | Gráfica de ventas por período (Recharts) | Frontend | ⏳ |
  
-### 🧪 Pruebas Sprint 3 — Día 12-14
+###  Pruebas Sprint 3 — Día 12-14
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -411,14 +411,14 @@ CREATE TABLE historial_envio (
  
 ## Criterios de Aceptación del Sprint 3
  
-1. ✅ El carrito sidebar funciona y persiste entre sesiones.
-2. ✅ Un cliente puede completar el checkout y pagar con PSE.
-3. ✅ El sistema muestra el resultado del pago (exitoso / pendiente / rechazado).
-4. ✅ El cliente puede rastrear su pedido con línea de tiempo de estados.
-5. ✅ Se envía correo de notificación al confirmar la compra y al cambiar el estado.
-6. ✅ El admin puede gestionar productos, pedidos y ver estadísticas.
-7. ✅ El flujo completo (registro → compra → seguimiento) funciona sin errores.
-8. ✅ Todas las vistas son responsivas en móvil, tablet y desktop.
+1.  El carrito sidebar funciona y persiste entre sesiones.
+2.  Un cliente puede completar el checkout y pagar con PSE.
+3.  El sistema muestra el resultado del pago (exitoso / pendiente / rechazado).
+4.  El cliente puede rastrear su pedido con línea de tiempo de estados.
+5.  Se envía correo de notificación al confirmar la compra y al cambiar el estado.
+6.  El admin puede gestionar productos, pedidos y ver estadísticas.
+7.  El flujo completo (registro → compra → seguimiento) funciona sin errores.
+8.  Todas las vistas son responsivas en móvil, tablet y desktop.
 ---
  
 ## Distribución de Trabajo — Sprint 3
@@ -435,7 +435,7 @@ CREATE TABLE historial_envio (
  
 ---
  
-# 📊 Resumen General
+#  Resumen General
  
 ## Cronograma Visual (Gantt Simplificado)
  
