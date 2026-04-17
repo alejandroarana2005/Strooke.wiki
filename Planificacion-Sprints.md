@@ -82,7 +82,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
 | T-016 | Definir convenciones de Git (ramas, commits, PRs) | Líder |
 | T-017 | Configurar GitHub Projects con tablero Kanban | Líder |
  
-### 📚 Documentación Wiki — Día 8-14
+###  Documentación Wiki — Día 8-14
  
 | # | Tarea | Responsable |
 |---|-------|-------------|
