@@ -1,0 +1,1 @@
+[Link al archivo GCS - Strooke](https://www.notion.so/Gesti-n-de-la-Configuraci-n-del-Software-Strooke-349102eff3a381d1bb2fd025c29ef226?source=copy_link)
