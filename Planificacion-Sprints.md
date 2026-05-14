@@ -69,7 +69,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
 | T-010 | Crear diagrama de clases (UML) | BD/QA | ✅ |
 | T-011 | Crear diagramas de secuencia (UML) | BD/QA | ✅ |
  
-### ⚙️ Configuración del Proyecto — Día 5-10
+###  Configuración del Proyecto — Día 5-10
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
