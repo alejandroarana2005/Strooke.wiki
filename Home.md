@@ -41,7 +41,7 @@
  
 ---
  
-## 👥 Equipo de Desarrollo
+##  Equipo de Desarrollo
  
 | Nombre | Rol | GitHub |
 |--------|-----|--------|
@@ -64,7 +64,7 @@
  
 ---
  
-## 🛠️ Tecnologías utilizadas
+##  Tecnologías utilizadas
  
 ```
 Frontend   → React 19 + Vite + Tailwind CSS
