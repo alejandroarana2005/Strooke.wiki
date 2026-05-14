@@ -48,7 +48,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
  
 ## Tareas del Sprint 1
  
-### 📋 Análisis de Requerimientos — Día 1-4
+###  Análisis de Requerimientos — Día 1-4
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -59,7 +59,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
 | T-005 | Listar requerimientos no funcionales con métricas | Product Owner | ✅ |
 | T-006 | Definir actores y roles del sistema | Product Owner | ✅ |
  
-### 🔄 Diseño del Sistema — Día 3-8
+###  Diseño del Sistema — Día 3-8
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -80,7 +80,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
 | T-016 | Definir convenciones de Git (ramas, commits, PRs) | Líder | ✅ |
 | T-017 | Configurar GitHub Projects con tablero Kanban | Líder | ✅ |
  
-### 📚 Documentación Wiki — Día 8-14
+###  Documentación Wiki — Día 8-14
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
@@ -137,7 +137,7 @@ Backlog → To Do (Sprint) → In Progress → In Review → Done
  
 ## Tareas Técnicas del Sprint 2
  
-### 🔧 Configuración Inicial — Día 1-2
+###  Configuración Inicial — Día 1-2
  
 | # | Tarea | Responsable | Estado |
 |---|-------|-------------|--------|
