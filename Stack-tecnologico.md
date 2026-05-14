@@ -1,4 +1,4 @@
-# ⚙️ Stack Tecnológico
+#  Stack Tecnológico
  
 ## Tecnologías Seleccionadas y Justificación
  
