@@ -1,4 +1,4 @@
-# 🧢 Strooke — Plataforma Web para Venta y Distribución de Gorras
+#  Strooke — Plataforma Web para Venta y Distribución de Gorras
  
 ---
  
