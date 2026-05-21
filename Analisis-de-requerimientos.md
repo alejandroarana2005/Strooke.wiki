@@ -10,44 +10,44 @@ Las historias de usuario siguen el formato: **Como** `[rol]` **quiero** `[accion
  
 | Identificador | Nombre | Descripcion |
 |----|-------|-------------|
-| HU-01 | Cliente | Como cliente, quiero registrarme en la plataforma para poder realizar compras. |
-| HU-02 | Cliente / Administrador | Como cliente, quiero iniciar sesion con mi correo y contrasena para acceder a mi cuenta. |
-| HU-03 | Cliente | Como cliente, quiero recuperar mi contrasena por correo para no perder acceso a mi cuenta. |
-| HU-04 | Cliente | Como cliente, quiero editar mi perfil para mantener mis datos actualizados. |
-| HU-05 | Cliente | Como cliente, quiero ver mi historial de compras para llevar un registro de mis pedidos anteriores. |
+| HU-01 | Registro de usuario| Como cliente, quiero registrarme en la plataforma para poder realizar compras. |
+| HU-02 | Inicio de sesión de usuario | Como cliente, quiero iniciar sesion con mi correo y contrasena para acceder a mi cuenta. |
+| HU-03 | Recuperar contraseña | Como cliente, quiero recuperar mi contrasena por correo para no perder acceso a mi cuenta. |
+| HU-04 | Edición de perfil | Como cliente, quiero editar mi perfil para mantener mis datos actualizados. |
+| HU-05 | Historial de compras | Como cliente, quiero ver mi historial de compras para llevar un registro de mis pedidos anteriores. |
 
 ### Modulo: Catalogo de Productos
  
-| ID | Actor | Descripcion |
+| ID | Nombre| Descripcion |
 |----|-------|-------------|
-| HU-06 | Cliente | Como cliente, quiero ver el catalogo de gorras para explorar los productos disponibles. |
-| HU-07 | Cliente | Como cliente, quiero filtrar productos por categoria para encontrar rapidamente el tipo de gorra que busco. |
-| HU-08 | Cliente | Como cliente, quiero buscar productos por nombre o categoria para encontrar una gorra especifica. |
-| HU-09 | Cliente | Como cliente, quiero ver el detalle de un producto para conocer sus caracteristicas antes de comprar. |
+| HU-06 | Visualizar catalogo | Como cliente, quiero ver el catalogo de gorras para explorar los productos disponibles. |
+| HU-07 | Filtros de catalogo | Como cliente, quiero filtrar productos por categoria para encontrar rapidamente el tipo de gorra que busco. |
+| HU-08 | Busqueda filtrada | Como cliente, quiero buscar productos por nombre o categoria para encontrar una gorra especifica. |
+| HU-09 | Visualización detalle producto| Como cliente, quiero ver el detalle de un producto para conocer sus caracteristicas antes de comprar. |
  
 ### Modulo: Sistema de Compras
  
-| ID | Actor | Descripcion |
+| ID | Nombre | Descripcion |
 |----|-------|-------------|
-| HU-10 | Cliente | Como cliente, quiero agregar productos al carrito para organizar mis compras antes de pagar. | Alta |
-| HU-11 | Cliente | Como cliente, quiero completar el proceso de checkout para formalizar mi pedido. | Alta |
-| HU-12 | Cliente | Como cliente, quiero simular el pago de mi pedido para completar la compra en el sistema. | Alta |
+| HU-10 | Agregar productos al carrito | Como cliente, quiero agregar productos al carrito para organizar mis compras antes de pagar. |
+| HU-11 | Checkout integrado | Como cliente, quiero completar el proceso de checkout para formalizar mi pedido. |
+| HU-12 | Pago integrado | Como cliente, quiero simular el pago de mi pedido para completar la compra en el sistema. |
 
 ### Modulo: Trazabilidad de Envios
  
-| ID | Actor | Descripcion |
+| ID | Nombre | Descripcion |
 |----|-------|-------------|
-| HU-13 | Cliente | Como cliente, quiero rastrear el estado de mi pedido para saber donde se encuentra mi compra. |
-| HU-14 | Cliente | Como cliente, quiero recibir notificaciones sobre mi pedido para estar informado sin ingresar al sistema. |
+| HU-13 | Ver estado de pedido | Como cliente, quiero rastrear el estado de mi pedido para saber donde se encuentra mi compra. |
+| HU-14 | Notificar estado de pedido | Como cliente, quiero recibir notificaciones sobre mi pedido para estar informado sin ingresar al sistema. |
 
 ### Modulo: Panel Administrativo
  
-| ID | Actor | Descripcion |
+| ID | Nombre | Descripcion |
 |----|-------|-------------|
-| HU-15 | Administrador | Como administrador, quiero gestionar el catalogo de productos para mantener la tienda actualizada. |
-| HU-16 | Administrador | Como administrador, quiero gestionar los pedidos del sistema para coordinar el proceso de despacho. |
-| HU-17 | Administrador | Como administrador, quiero ver estadisticas de ventas para tomar decisiones sobre el negocio. |
-| HU-18 | Administrador | Como administrador, quiero controlar el stock de productos para evitar vender sin inventario. |
+| HU-15 | Panel de administrador | Como administrador, quiero gestionar el catalogo de productos para mantener la tienda actualizada. |
+| HU-16 | Gestion de pedidos | Como administrador, quiero gestionar los pedidos del sistema para coordinar el proceso de despacho. |
+| HU-17 | Estadisticas de venta | Como administrador, quiero ver estadisticas de ventas para tomar decisiones sobre el negocio. |
+| HU-18 | Administras stock de productos| Como administrador, quiero controlar el stock de productos para evitar vender sin inventario. |
 
 
 #### Criterios de aceptacion
