@@ -7,7 +7,7 @@ Las actas de reunión documentan los encuentros realizados con el cliente y el e
 | Acta | Fecha | Participantes | Enlace |
 |------|-------|---------------|--------|
 | Reunión con cliente #1 | 1 de marzo de 2026 | Jerónimo Díaz — Juan Miguel Robayo | [Abrir PDF](../blob/main/docs/Acta_de_Reunion_Strooke.pdf) |
-| Reunión con cliente #2 | 25 de mayo de 2026 | Jerónimo Díaz — Juan Miguel Robayo | [Abrir PDF](../blob/main/docs/Acta_de_Reunion_Strooke.pdf) |
+| Reunión con cliente #2 | 25 de mayo de 2026 | Jerónimo Díaz — Juan Miguel Robayo | [Abrir PDF](docs/pruebas/Acta_Reunion_2_Strooke.pdf)       |
 ---
 
 ##  Ubicación en el repositorio
